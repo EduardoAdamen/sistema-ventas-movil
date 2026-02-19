@@ -1,0 +1,51 @@
+# ===============================
+# MAVEN
+# ===============================
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+
+# ===============================
+# LOGS
+# ===============================
+*.log
+logs/
+
+# ===============================
+# IDEs
+# ===============================
+
+# Eclipse
+.classpath
+.project
+.settings/
+.factorypath
+
+# IntelliJ
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# ===============================
+# ENVIRONMENT FILES
+# ===============================
+.env
+.env.local
+.env.production
+
+# ===============================
+# OS FILES
+# ===============================
+.DS_Store
+Thumbs.db
+
+# ===============================
+# TEMP FILES
+# ===============================
+*.swp
+*.tmp
